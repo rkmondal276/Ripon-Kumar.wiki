@@ -1,4 +1,5 @@
 Most users simply install Windows and continue their work, or play games, or do usual surfing. However, behind the scenes is one little detail, but very important, that assures the authenticity of your operating system and the security of the CD key. A statement of this special number is the foundation of your Windows license and is involved more in your digital life than you may think.
+
 ![enter image description here](https://i.pinimg.com/736x/27/4f/87/274f879ba3edca0433904772e6bed87d.jpg)
 
 ## What Is a Windows CD Key?
